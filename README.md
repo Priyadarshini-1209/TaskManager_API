@@ -26,7 +26,7 @@ A RESTful Task Management API built using Django and Django REST Framework.
 
 ```bash
 git clone https://github.com/Priyadarshini-1209/TaskManager_API
-cd WA2_TaskManager
+cd TaskManager_API
 ```
 
 2. Create and activate virtual environment:
