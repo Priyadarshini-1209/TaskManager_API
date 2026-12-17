@@ -25,7 +25,7 @@ A RESTful Task Management API built using Django and Django REST Framework.
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Priyadarshini-1209/TaskManager_API
 cd WA2_TaskManager
 ```
 
